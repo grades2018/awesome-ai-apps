@@ -156,6 +156,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Notion AI](https://www.notion.so/product/ai)**: AI-powered workspace for notes, docs, wikis, and databases.
 - **[NotebookLM](https://notebooklm.google.com)**: Google's research assistant that answers questions from your sources.
 - **[Mem](https://mem.ai/)**: Notes workspace that auto-organizes and surfaces related information.
+- **[ReMynd](https://remyndai.com/)**: macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - **[Obsidian](https://obsidian.md/)**: Local-first knowledge base of linked notes with AI plugins.
 - **[Heptabase](https://heptabase.com/)**: Visual knowledge management with AI-assisted linking.
 - **[Gamma](https://gamma.app/)**: Turns prompts into polished presentations, documents, and webpages.
